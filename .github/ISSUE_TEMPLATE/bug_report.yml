@@ -1,0 +1,66 @@
+name: 🐞 Bug report
+description: Something doesn't work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please check the [Troubleshooting guide](https://github.com/mrs1ddharthyadav/Jarvis/blob/main/docs/TROUBLESHOOTING.md) first. Most problems (mic, wake word, SmartScreen, antivirus) are covered there.
+        ⚠️ **Never paste your API key.** Remove personal info (window titles, Wi-Fi names) from logs.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you say or do, what did you expect, and what happened instead?
+      placeholder: I said "bookmark this tab" in Chrome. Jarvis replied "Google Chrome isn't open" but Chrome was open.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start Jarvis.exe
+        2. Open Chrome
+        3. Press Ctrl+Alt+Space and say "bookmark this tab"
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you run Jarvis?
+      options:
+        - Jarvis.exe (release download)
+        - From source (run.bat)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Jarvis version
+      placeholder: v1.0.0
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win + R, type `winver`, press Enter
+      placeholder: Windows 11 23H2
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - auto (default)
+        - offline
+        - online
+  - type: input
+    id: mic
+    attributes:
+      label: Microphone
+      placeholder: Laptop mic / USB mic / Bluetooth headset (model)
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Last 20–30 lines of `%APPDATA%\Jarvis\jarvis.log`
+      render: text

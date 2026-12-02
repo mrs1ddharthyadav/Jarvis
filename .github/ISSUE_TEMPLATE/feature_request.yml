@@ -1,0 +1,31 @@
+name: ✨ Feature or app request
+description: Suggest a new command, an app skill pack, or an improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Jarvis to do?
+      placeholder: Add a skill pack for OBS Studio so I can say "start recording" and "switch to scene gameplay".
+    validations:
+      required: true
+  - type: textarea
+    id: phrases
+    attributes:
+      label: What would you say?
+      description: Example voice commands
+      placeholder: |
+        start recording
+        stop recording
+        switch to scene gameplay
+  - type: input
+    id: app
+    attributes:
+      label: App (if this is about a specific app)
+      placeholder: OBS Studio 30
+  - type: textarea
+    id: shortcuts
+    attributes:
+      label: Keyboard shortcuts (if you know them)
+      description: Skill packs work through the app's own shortcuts
+      placeholder: Ctrl+Shift+R = start/stop recording

@@ -1,0 +1,6 @@
+# Windows project: keep Windows line endings for scripts, normalize the rest
+* text=auto
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.png binary
+*.ico binary

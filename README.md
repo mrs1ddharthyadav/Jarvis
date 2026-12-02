@@ -193,6 +193,8 @@ Jarvis never records in the background. Only the wake-word detector listens, loc
 | 🛠️ **[Troubleshooting](docs/TROUBLESHOOTING.md)** | 30+ problems with step-by-step fixes: install, mic, wake word, voice, apps, Wi-Fi, Claude, performance |
 | 🗣️ **[Voice Commands](VOICE_COMMANDS.md)** | The complete list of phrases |
 | 👩‍💻 **[Developer Guide](docs/DEVELOPER.md)** | Run from source, build `Jarvis.exe`, project structure, add your own commands and skill packs |
+| 🤝 **[Contributing](CONTRIBUTING.md)** | How to report bugs, request apps, and send improvements |
+| 📝 **[Changelog](CHANGELOG.md)** | What's new in each version |
 
 ---
 
