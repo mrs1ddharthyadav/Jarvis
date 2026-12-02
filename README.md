@@ -14,6 +14,7 @@ Works fully offline. Gets smarter when you're online.
 ![Offline ready](https://img.shields.io/badge/Offline-ready-3dffa8)
 ![Actions](https://img.shields.io/badge/PC%20actions-65-29e6ff)
 ![App commands](https://img.shields.io/badge/App%20commands-228-29e6ff)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 <img src="docs/hud.png" alt="Jarvis HUD showing system vitals, network, the arc reactor, active window commands and the conversation log" width="100%">
 
@@ -212,6 +213,8 @@ Details, options and how to add features: **[Developer Guide](docs/DEVELOPER.md)
 <div align="center">
 
 Built with Python · faster-whisper · openWakeWord · pywebview · Windows UI Automation · Claude
+
+Released under the [MIT License](LICENSE). Free to use, modify and share; keep the copyright notice.
 
 *If Jarvis is useful to you, give the repo a ⭐. It helps others find it.*
 
