@@ -1,0 +1,61 @@
+# WinAssistent configuration. Restart the assistant after editing.
+
+[assistant]
+name = "Jarvis"
+# auto    = use online services when internet + API key are available, otherwise offline
+# online  = prefer online (still falls back to offline if a request fails)
+# offline = never use the internet
+mode = "auto"
+# Simple commands ("volume 50", "open notepad") run instantly on the local
+# matcher even when online. Set false to send everything to Claude.
+prefer_local_for_simple = true
+
+[activation]
+# Press this anywhere in Windows to make the assistant listen.
+hotkey = "ctrl+alt+space"
+# Also listen for a spoken wake word (offline, via openWakeWord).
+wake_word = true
+# Built-in models: hey_jarvis, alexa, hey_mycroft, hey_rhasspy
+wake_word_model = "hey_jarvis"
+wake_threshold = 0.5
+
+[speech]
+# Which microphone to use: part of its name, e.g. "Microphone Array" (laptop mic)
+# or "WH-CH520" (headset). Empty = Windows default. See: run.bat --mic-test
+input_device = ""
+# Boost a quiet microphone (1 = normal, 3-6 for weak Bluetooth headset mics)
+mic_gain = 3.0
+# Online recognizer language (Google). e.g. en-IN, en-US, hi-IN
+language = "en-IN"
+# Offline Whisper model: tiny.en, base.en, small.en (English) or tiny, base, small (multilingual)
+offline_model = "base.en"
+# Language hint for Whisper ("" = auto-detect; only works with multilingual models)
+offline_language = "en"
+# Stop recording after this many seconds of silence
+silence_seconds = 1.0
+max_seconds = 12
+# Microphone loudness that counts as speech. 0 = auto-calibrate at startup.
+energy_threshold = 0
+
+[voice]
+# Use Microsoft neural voices when online (falls back to the Windows voice offline)
+online_tts = true
+online_voice = "en-IN-NeerjaNeural"
+# Offline Windows voice speed, -10 (slow) to 10 (fast)
+offline_rate = 1
+
+[claude]
+model = "claude-opus-5-5"
+# low = fastest replies (best for voice); medium/high = more careful reasoning
+effort = "low"
+# Forget the conversation after this many idle minutes
+memory_minutes = 5
+
+[weather]
+# Leave empty to let the weather service guess from your IP address
+city = ""
+
+[apps]
+# Your own spoken names for apps: "what you say" = "command, path, or URI"
+# "my editor" = "C:\\Program Files\\Notepad++\\notepad++.exe"
+"vs code" = "code"

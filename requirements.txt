@@ -1,0 +1,31 @@
+# Online brain (Claude)
+anthropic
+
+# Microphone + audio math
+sounddevice
+numpy
+
+# Speech-to-text: online (Google, free) + offline (Whisper)
+SpeechRecognition
+faster-whisper
+
+# Wake word ("hey jarvis"), fully offline
+openwakeword
+
+# Text-to-speech: online neural voices (offline uses built-in Windows SAPI)
+edge-tts
+
+# Windows system control
+comtypes
+pycaw
+screen-brightness-control
+psutil
+Pillow
+keyboard
+uiautomation
+
+# Jarvis HUD desktop window (uses the built-in Edge WebView2)
+pywebview
+
+# Packaging into Jarvis.exe
+pyinstaller
